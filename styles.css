@@ -1,0 +1,532 @@
+/* UNEB UACE 2026 Candidate Support Portal - one stylesheet for all pages */
+
+/* Colours of Victoria University Kampala (red and blue), used on every page */
+:root {
+  --vu-red: #d01820;
+  --vu-red-dark: #a8131a;
+  --vu-blue: #60a0d8;
+  --vu-blue-mid: #2e7bb8;
+  --vu-blue-deep: #1c5587;
+  --dark: #2b2f33;
+  --text: #1e2328;
+  --muted: #5f6873;
+  --page: #f3f6f9;
+  --line: #dde3ea;
+  --table-line: #9aa8ba;
+  --row-alt: #eef4fa;
+}
+
+/* Global styles: same font, background and heading colours on all pages */
+* {
+  box-sizing: border-box;
+}
+
+/* The page is a column, so the footer stays at the bottom even on short pages */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Roboto, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--page);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--vu-blue-deep);
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+}
+
+h3 {
+  margin: 22px 0 8px;
+  font-size: 19px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+a {
+  color: var(--vu-blue-deep);
+}
+
+a:hover {
+  color: var(--vu-red);
+}
+
+/* Centres the content and keeps it the same width on every page */
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Top bar: address on the left, phone and the malpractice link on the right */
+.top-bar {
+  background-color: var(--dark);
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.top-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.top-bar p {
+  margin: 0;
+}
+
+.top-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 40px;
+}
+
+.top-bar a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.top-bar a.top-action {
+  color: #ff6b6b;
+}
+
+.top-bar a:hover {
+  text-decoration: underline;
+}
+
+.icon {
+  width: 15px;
+  height: 15px;
+  margin-right: 8px;
+  vertical-align: -2px;
+  fill: currentColor;
+}
+
+/* Logo bar: emblem and portal name on the left, the menu on the right */
+.brand-bar {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 32px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.portal-name {
+  max-width: 320px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--vu-blue-deep);
+}
+
+.portal-name .red {
+  color: var(--vu-red);
+}
+
+/* Navigation: horizontal, no underline, colour changes on hover, same on every page */
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 34px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 0;
+  font-size: 18px;
+  color: #4a5560;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.main-nav a:hover {
+  color: var(--vu-red);
+}
+
+.main-nav a[aria-current="page"] {
+  color: var(--vu-red);
+  border-bottom-color: var(--vu-red);
+}
+
+/* Blue banner of the home page: big welcome text on the left, photo on the right */
+.hero,
+.page-banner {
+  color: #ffffff;
+  background-color: var(--vu-blue-deep);
+  background-image:
+    radial-gradient(ellipse at 75% 15%, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 45%),
+    radial-gradient(ellipse at 55% 110%, rgba(96, 160, 216, 0.55) 0%, rgba(96, 160, 216, 0) 55%),
+    linear-gradient(100deg, #164a78 0%, #1f5e99 40%, #4f93cf 100%);
+}
+
+.hero-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  min-height: 480px;
+}
+
+.hero-text {
+  align-self: center;
+  padding: 56px 0;
+}
+
+.hero h1 {
+  margin: 0 0 16px;
+  font-size: 68px;
+  font-weight: 500;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.hero-subtitle {
+  margin: 0 0 26px;
+  font-size: 28px;
+}
+
+.hero-note {
+  margin: 0;
+  font-size: 18px;
+  color: #dcebf8;
+}
+
+.hero-photo {
+  display: block;
+  width: 508px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 18px 18px 0 0;
+}
+
+/* Smaller banner with the page title on the other pages */
+.page-banner {
+  padding: 44px 0;
+}
+
+.page-banner h1 {
+  margin: 0 0 6px;
+  font-size: 40px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.crumbs {
+  margin: 0;
+  color: #dcebf8;
+}
+
+.crumbs a {
+  color: #ffffff;
+}
+
+/* Main area: white cards on a light background */
+main {
+  flex: 1;
+  padding: 40px 0 56px;
+}
+
+.card {
+  margin-bottom: 24px;
+  padding: 28px 32px;
+  background-color: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.page-intro {
+  color: var(--muted);
+}
+
+.day-steps li,
+.carry-list li {
+  margin-bottom: 8px;
+}
+
+/* Items to carry or not carry: square bullet points */
+.carry-list {
+  list-style-type: square;
+  padding-left: 22px;
+}
+
+.carry-list li::marker {
+  color: var(--vu-red);
+}
+
+/* Official reminder: a red line on the left marks a warning */
+.reminder {
+  border-left: 6px solid var(--vu-red);
+}
+
+/* Table: visible borders, padding, white bold header, alternating rows */
+.table-box {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  padding: 0 0 12px;
+  font-weight: 700;
+  color: var(--vu-blue-deep);
+  text-align: left;
+}
+
+th,
+td {
+  padding: 10px 14px;
+  border: 1px solid var(--table-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background-color: var(--vu-blue-deep);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--row-alt);
+}
+
+/* A date cell that spans two rows keeps a white background */
+tbody td[rowspan] {
+  background-color: #ffffff;
+  font-weight: 600;
+}
+
+tfoot td {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Help desk form */
+form {
+  max-width: 680px;
+}
+
+label {
+  display: block;
+  margin: 16px 0 4px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--text);
+  background-color: #ffffff;
+  border: 1px solid var(--table-line);
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--vu-blue);
+  outline-offset: 1px;
+}
+
+fieldset {
+  margin: 20px 0 0;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 6px;
+  font-weight: 600;
+  color: var(--vu-blue-deep);
+}
+
+/* One radio button or check box with its label; they stay together on one line */
+.option {
+  display: inline-block;
+  margin: 4px 20px 4px 0;
+  white-space: nowrap;
+}
+
+.option label {
+  display: inline;
+  margin: 0 0 0 4px;
+  font-weight: 400;
+}
+
+.hint {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.required {
+  color: var(--vu-red);
+}
+
+/* Buttons: red for the main action, blue outline for the second one */
+.button {
+  display: inline-block;
+  margin: 20px 12px 0 0;
+  padding: 12px 24px;
+  font: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--vu-red);
+  border: 2px solid var(--vu-red);
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  color: #ffffff;
+  background-color: var(--vu-red-dark);
+  border-color: var(--vu-red-dark);
+}
+
+.button-outline {
+  color: var(--vu-blue-deep);
+  background-color: #ffffff;
+  border-color: var(--vu-blue-deep);
+}
+
+.button-outline:hover {
+  color: #ffffff;
+  background-color: var(--vu-blue-deep);
+  border-color: var(--vu-blue-deep);
+}
+
+/* Footer: contacts, address, quick links and copyright */
+.site-footer {
+  padding-top: 40px;
+  background-color: var(--dark);
+  color: #c9ced4;
+  font-size: 15px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1.2fr 1fr;
+  gap: 32px;
+}
+
+.site-footer h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.site-footer a {
+  color: #ffffff;
+}
+
+address {
+  font-style: normal;
+}
+
+.footer-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-bottom {
+  margin-top: 32px;
+  padding: 16px 0;
+  border-top: 1px solid #454b51;
+  font-size: 14px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* Tablets and phones: one column, smaller banner text */
+@media (max-width: 900px) {
+  .two-cols,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 0;
+  }
+
+  .hero-text {
+    padding: 40px 0 8px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .hero-subtitle {
+    font-size: 22px;
+  }
+
+  .hero-photo {
+    width: 100%;
+    max-width: 508px;
+    height: 260px;
+  }
+
+  .card {
+    padding: 22px 20px;
+  }
+}
