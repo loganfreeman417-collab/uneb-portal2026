@@ -1,5 +1,3 @@
-/* UNEB UACE 2026 Candidate Support Portal - one stylesheet for all pages */
-
 /* Colours of Victoria University Kampala (red and blue), used on every page */
 :root {
   --vu-red: #d01820;
@@ -293,10 +291,7 @@ main {
   color: var(--vu-red);
 }
 
-/* Official reminder: a red line on the left marks a warning */
-.reminder {
-  border-left: 6px solid var(--vu-red);
-}
+
 
 /* Table: visible borders, padding, white bold header, alternating rows */
 .table-box {
